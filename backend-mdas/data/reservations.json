@@ -1,0 +1,61 @@
+[ {
+  "id" : 1,
+  "vehicle" : "B-123-ABC",
+  "spot" : "A-02",
+  "owner" : "Popescu Ion",
+  "startDate" : "2025-11-18",
+  "startTime" : "08:00",
+  "endDate" : "2025-12-04",
+  "endTime" : "18:00",
+  "status" : "active"
+}, {
+  "id" : 2,
+  "vehicle" : "B-789-DEF",
+  "spot" : "A-06",
+  "owner" : "Vasilescu Andrei",
+  "startDate" : "18.11.2025",
+  "startTime" : "09:30",
+  "endDate" : "18.11.2025",
+  "endTime" : "17:00",
+  "status" : "active"
+}, {
+  "id" : 3,
+  "vehicle" : "B-321-GHI",
+  "spot" : "A-04",
+  "owner" : "Georgescu Elena",
+  "startDate" : "19.11.2025",
+  "startTime" : "07:00",
+  "endDate" : "19.11.2025",
+  "endTime" : "16:00",
+  "status" : "pending"
+}, {
+  "id" : 4,
+  "vehicle" : "B-987-MNO",
+  "spot" : "B-12",
+  "owner" : "Dumitrescu Ana",
+  "startDate" : "18.11.2025",
+  "startTime" : "10:00",
+  "endDate" : "18.11.2025",
+  "endTime" : "14:00",
+  "status" : "active"
+}, {
+  "id" : 5,
+  "vehicle" : "B-456-XYZ",
+  "spot" : "C-05",
+  "owner" : "Ionescu Maria",
+  "startDate" : "17.11.2025",
+  "startTime" : "08:00",
+  "endDate" : "17.11.2025",
+  "endTime" : "18:00",
+  "status" : "completed"
+}, {
+  "id" : 6,
+  "vehicle" : "B-147-PQR",
+  "spot" : "D-08",
+  "owner" : "Stoica Victor",
+  "startDate" : "16.11.2025",
+  "startTime" : "12:00",
+  "endDate" : "16.11.2025",
+  "endTime" : "20:00",
+  "status" : "cancelled"
+} ]

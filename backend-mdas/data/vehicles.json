@@ -1,0 +1,64 @@
+[ {
+  "id" : 1,
+  "plate" : "B-123-ABC",
+  "owner" : "Popescu Ion",
+  "make" : "Dacia",
+  "model" : "Logan",
+  "color" : "#0000FF",
+  "colorName" : "Albastru",
+  "inParking" : true
+}, {
+  "id" : 3,
+  "plate" : "B-789-DEF",
+  "owner" : "Vasilescu Andrei",
+  "make" : "BMW",
+  "model" : "X5",
+  "color" : "#000000",
+  "colorName" : "Negru",
+  "inParking" : true
+}, {
+  "id" : 4,
+  "plate" : "B-321-GHI",
+  "owner" : "Georgescu Elena",
+  "make" : "Audi",
+  "model" : "A4",
+  "color" : "#C0C0C0",
+  "colorName" : "Argintiu",
+  "inParking" : true
+}, {
+  "id" : 5,
+  "plate" : "B-654-JKL",
+  "owner" : "Marinescu Dan",
+  "make" : "Mercedes",
+  "model" : "C-Class",
+  "color" : "#FFFFFF",
+  "colorName" : "Alb",
+  "inParking" : false
+}, {
+  "id" : 6,
+  "plate" : "B-987-MNO",
+  "owner" : "Dumitrescu Ana",
+  "make" : "Renault",
+  "model" : "Clio",
+  "color" : "#808080",
+  "colorName" : "Gri",
+  "inParking" : true
+}, {
+  "id" : 7,
+  "plate" : "B-147-PQR",
+  "owner" : "Stoica Victor",
+  "make" : "Ford",
+  "model" : "Focus",
+  "color" : "#008000",
+  "colorName" : "Verde",
+  "inParking" : false
+}, {
+  "id" : 8,
+  "plate" : "B-258-STU",
+  "owner" : "Constantinescu Laura",
+  "make" : "Toyota",
+  "model" : "Corolla",
+  "color" : "#964B00",
+  "colorName" : "Maro",
+  "inParking" : true
+} ]

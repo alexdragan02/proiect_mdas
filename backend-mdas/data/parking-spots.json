@@ -1,0 +1,36 @@
+[ {
+  "id" : 2,
+  "number" : "A-02",
+  "status" : "occupied",
+  "vehicle" : "B-123-ABC"
+}, {
+  "id" : 3,
+  "number" : "A-03",
+  "status" : "available",
+  "vehicle" : "B-456-XYZ"
+}, {
+  "id" : 4,
+  "number" : "A-04",
+  "status" : "reserved",
+  "vehicle" : null
+}, {
+  "id" : 5,
+  "number" : "A-05",
+  "status" : "available",
+  "vehicle" : null
+}, {
+  "id" : 6,
+  "number" : "A-06",
+  "status" : "occupied",
+  "vehicle" : "B-789-DEF"
+}, {
+  "id" : 7,
+  "number" : "A-07",
+  "status" : "available",
+  "vehicle" : null
+}, {
+  "id" : 8,
+  "number" : "A-08",
+  "status" : "available",
+  "vehicle" : null
+} ]
